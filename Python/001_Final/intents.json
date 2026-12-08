@@ -1,3 +1,22 @@
 {
+    "intents": [
+        {
+            "tag": "greeting", 
+            "patterns":["hi", "hello", "whats up", "greetings", "bootup", "hey"],
+            "responses":  ["Hi there! Ask me anything about pcs!","Hi! Got a build in mind? Questions to spare? Ask me 'bout CPUs and GPUs, I'm always right there!", "Well well well, look who booted up! Ask me anything about GPUs and CPUs. I've got more cores than a fruit stand."]   
+        
+        },
+        {
+            "tag":"goodbye",
+            "patterns":["bye", "see you later", "goodbye", "shut down", "exit", "power off" ],
+            "responses":["Goodbye!","See you later!", "Alrighty then powering down!", "Shutting down!"]
+
+
+
+        }
+
+
+
+    ]
     
 }
