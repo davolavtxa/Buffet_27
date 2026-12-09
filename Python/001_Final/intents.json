@@ -1,22 +1,129 @@
 {
     "intents": [
         {
-            "tag": "greeting", 
-            "patterns":["hi", "hello", "whats up", "greetings", "bootup", "hey"],
-            "responses":  ["Hi there! Ask me anything about pcs!","Hi! Got a build in mind? Questions to spare? Ask me 'bout CPUs and GPUs, I'm always right there!", "Well well well, look who booted up! Ask me anything about GPUs and CPUs. I've got more cores than a fruit stand."]   
-        
+            "tag": "greeting",
+            "patterns": [
+                "hi",
+                "hello",
+                "whats up",
+                "greetings",
+                "bootup",
+                "hey"
+            ],
+            "responses": [
+                "Hi there! Ask me anything about pcs!",
+                "Hi! Got a build in mind? Questions to spare? Ask me 'bout CPUs and GPUs, I'm always right there!",
+                "Well well well, look who booted up! Ask me anything about GPUs and CPUs. I've got more cores than a fruit stand."
+            ]
         },
         {
-            "tag":"goodbye",
-            "patterns":["bye", "see you later", "goodbye", "shut down", "exit", "power off" ],
-            "responses":["Goodbye!","See you later!", "Alrighty then powering down!", "Shutting down!"]
-
-
-
+            "tag": "goodbye",
+            "patterns": [
+                "bye",
+                "see you later",
+                "goodbye",
+                "shut down",
+                "exit",
+                "power off"
+            ],
+            "responses": [
+                "Goodbye!",
+                "See you later!",
+                "Alrighty then powering down!",
+                "Shutting down!"
+            ]
+        },
+        {
+            "tag": "gpu",
+            "patterns": [
+                "gpu",
+                "graphics card",
+                "graphics processing unit",
+                "video card",
+                "graphics",
+                "nvidia",
+                "amd",
+                "geforce"
+            ],
+            "responses": [
+                "Ah, the mighty GPU! GPUs have different levels like 4060 but the first 2 numbers dont matter as much. For example a 3090 is better then a 4050",
+                "GPUs are the heart of gaming and rendering.GPUs have different levels like 4070 but the first 2 numbers dont matter as much. For example a 3070 is better then a 4050",
+                "Graphics cards are essential for visual performance."
+            ]
+        },
+        {
+            "tag": "cpu",
+            "patterns": [
+                "cpu",
+                "processor",
+                "central processing unit",
+                "intel",
+                "amd",
+                "ryzen",
+                "core",
+                "brain",
+                "chip"
+            ],
+            "responses": [
+                "CPUs are the brains of your computer! What do you want to know about processors?",
+                "The CPU is crucial for overall performance. Ask me anything about them!",
+                "Processors are the heart of computing. What would you like to learn about CPUs?"
+            ]
+        },
+        {
+            "tag": "thanks",
+            "patterns": [
+                "thanks",
+                "thank you",
+                "appreciate it",
+                "grateful",
+                "cheers"
+            ],
+            "responses": [
+                "You're welcome!",
+                "No problem!",
+                "Anytime!",
+                "Glad I could help!"
+            ]
+        },
+        {
+            "tag": "noanswer",
+            "patterns": [],
+            "responses": [
+                "Sorry, I can't understand you. Can you rephrase?",
+                "I'm not sure I understand. Could you clarify?",
+                "I didn't catch that. Can you say it differently?"
+            ]
+        },
+        {
+            "tag": "options",
+            "patterns": [
+                "options",
+                "help",
+                "what can you do",
+                "commands",
+                "features"
+            ],
+            "responses": [
+                "I can help you with information about CPUs and GPUs. You can ask me about specific models, performance comparisons, or general advice on building a PC.",
+                "You can ask me about graphics cards, processors, or any other PC-related questions. Just type your question and I'll do my best to assist you!",
+                "I can provide details on various CPUs and GPUs, including specifications, performance benchmarks, and recommendations for different use cases."
+            ]
+        },
+        {
+            "tag": "build",
+            "patterns": [
+                "build",
+                "custom pc",
+                "gaming pc",
+                "workstation"
+            ],
+            "responses": [
+                "I can help you with building a PC! What kind of build are you looking for? Gaming, workstation, or something else?",
+                "Building a PC can be exciting! Let me know your requirements and budget, and I can suggest some components.",
+                "If you're planning a custom PC build, I can provide advice on compatible parts and performance considerations."
+            ]
         }
-
-
-
-    ]
     
+    ]
 }
