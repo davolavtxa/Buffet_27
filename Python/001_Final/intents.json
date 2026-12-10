@@ -3,37 +3,22 @@
         {
             "tag": "greeting",
             "patterns": [
-                "hi",
-                "hello",
-                "hey",
-                "hey there",
-                "greetings",
-                "whats up",
-                "what's up",
-                "good morning",
-                "good evening",
-                "bootup",
-                "anyone there"
+                "hi", "hello", "hey", "hey there", "hi there", "hello there", "greetings",
+                "whats up", "sup", "yo", "good morning", "good afternoon", "good evening",
+                "bootup", "anyone there", "are you there", "howdy", "hiya"
             ],
             "responses": [
                 "Hi there! Ask me anything about PCs!",
                 "Hi! Got a build in mind? Questions to spare? Ask me about CPUs, GPUs, RAM and more!",
-                "Well well well, look who booted up! Ask me anything about PC parts. I've got more cores than a fruit stand."
+                "Well well well, look who booted up! Ask me anything about PC parts. I have more cores than a fruit stand."
             ]
         },
         {
             "tag": "goodbye",
             "patterns": [
-                "bye",
-                "goodbye",
-                "see you later",
-                "see ya",
-                "talk to you later",
-                "i'm done",
-                "that's all for now",
-                "shut down",
-                "power off",
-                "quit"
+                "bye", "goodbye", "see you later", "see ya", "later", "talk to you later",
+                "i am done", "im done", "thats all for now", "that is all", "shut down",
+                "power off", "quit", "i have to go", "gotta go", "good night", "catch you later"
             ],
             "responses": [
                 "Goodbye! Happy building!",
@@ -45,17 +30,12 @@
         {
             "tag": "thanks",
             "patterns": [
-                "thanks",
-                "thank you",
-                "thanks a lot",
-                "appreciate it",
-                "i appreciate the help",
-                "that helps",
-                "cheers",
-                "much appreciated"
+                "thanks", "thank you", "thanks a lot", "thank you so much", "thanks for the help",
+                "appreciate it", "i appreciate the help", "that helps", "that was helpful",
+                "cheers", "much appreciated", "great thanks", "awesome thanks", "nice thank you"
             ],
             "responses": [
-                "You're welcome!",
+                "You are welcome!",
                 "No problem!",
                 "Anytime!",
                 "Glad I could help!"
@@ -64,75 +44,128 @@
         {
             "tag": "options",
             "patterns": [
-                "options",
-                "help",
-                "what can you do",
-                "what can i ask you",
-                "commands",
-                "features",
-                "how do you work",
-                "what do you know"
+                "options", "help", "help me", "what can you do", "what can i ask you",
+                "what can i ask", "commands", "features", "how do you work", "what do you know",
+                "what do you know about", "what topics do you know", "what are you", "who are you",
+                "what is your purpose", "show me what you can do"
             ],
             "responses": [
                 "I can explain PC parts (CPUs, GPUs, RAM, storage, motherboards, power supplies, and cooling), help you understand model names, and give general advice on planning a build.",
                 "Ask me about graphics cards, processors, memory, storage, power supplies, cooling, or how to plan a PC build. I give general guidance, so check current prices and reviews before buying.",
-                "I can break down how PC parts work, what to look for in each one, and how to make sure they're compatible with each other."
-            ]
-        },
-        {
-            "tag": "gpu",
-            "patterns": [
-                "gpu",
-                "graphics card",
-                "graphics processing unit",
-                "video card",
-                "what is a gpu",
-                "tell me about graphics cards",
-                "how do i pick a graphics card",
-                "which graphics card should i buy",
-                "what gpu do i need for gaming",
-                "how do nvidia gpu names work",
-                "what do the gpu numbers mean",
-                "what is a geforce card",
-                "what is a radeon card"
-            ],
-            "responses": [
-                "Ah, the mighty GPU! It handles graphics for gaming, video editing, and 3D rendering. For NVIDIA names like the RTX 4070, the first digits are the generation (40 series) and the last two digits are the tier (70). A higher tier in the same generation is faster, and a newer generation is usually faster at the same tier. But a high tier from an older generation can beat a low tier from a newer one, so a 3090 can still beat a 4050.",
-                "GPUs are the heart of gaming and rendering. When comparing cards, look at independent benchmarks for the games you play at your screen's resolution (1080p, 1440p, or 4K), and also check the amount of video memory (VRAM), since higher resolutions and detailed textures need more.",
-                "A graphics card matters most for gaming, 3D work, and video effects. Match it to your monitor: a 1080p screen needs far less GPU power than a 4K one, so there's no need to overspend if you play at lower resolutions."
+                "I can break down how PC parts work, what to look for in each one, and how to make sure they are compatible with each other."
             ]
         },
         {
             "tag": "cpu",
             "patterns": [
-                "cpu",
-                "processor",
-                "central processing unit",
-                "what is a cpu",
-                "tell me about processors",
-                "which processor should i buy",
-                "how do i pick a cpu",
-                "what cpu do i need for gaming",
-                "what is ryzen",
-                "what is intel core",
-                "how many cores do i need",
-                "what do cores and threads mean"
+                "cpu", "processor", "central processing unit", "what is a cpu", "what is a processor",
+                "whats a cpu", "whats a processor", "tell me about cpus", "tell me about processors",
+                "explain what a cpu is", "explain processors", "what is the brain of a pc",
+                "whats the brain of a pc", "what is the brain of a computer", "brain of the computer",
+                "what is ryzen", "what is intel core", "what is a ryzen processor",
+                "what do i3 i5 i7 mean", "what does core i5 mean", "what does ryzen 5 mean",
+                "what is the difference between ryzen 5 and ryzen 7", "what is the difference between i5 and i7"
             ],
             "responses": [
-                "The CPU is the brain of your computer. For gaming, strong per-core speed matters most, while video editing, streaming, and 3D rendering benefit from more cores and threads. Intel's lineup is Core i3/i5/i7/i9 (and Core Ultra) and AMD's is Ryzen 3/5/7/9, and within each family a higher number is generally a higher tier.",
-                "For most gaming builds a mid-range CPU (like a Ryzen 5 or Core i5 class chip) is plenty, and putting more of your budget into the GPU usually helps more. Heavy multitasking and creative work can justify stepping up to 8 or more cores.",
-                "When choosing a CPU, check the socket first, because it has to match your motherboard. Then compare benchmarks for the kind of work you do rather than relying on core counts or clock speeds alone."
+                "The CPU is the brain of your computer. Intel's lineup is Core i3/i5/i7/i9 (and Core Ultra) and AMD's is Ryzen 3/5/7/9. Within each family, a higher number is generally a higher tier.",
+                "A CPU (processor) is the chip that runs your programs and tells the other parts what to do. Ask me what it does, how many cores you need, or how to pick one!"
+            ]
+        },
+        {
+            "tag": "cpu_function",
+            "patterns": [
+                "what does a cpu do", "what does the cpu do", "what does a processor do",
+                "what does the processor do", "what is the cpu for", "what is a cpu used for",
+                "what is the job of the cpu", "what is the purpose of a cpu", "why do i need a cpu",
+                "how does a cpu work", "how does the cpu work", "how does a processor work",
+                "what does the brain of the pc do", "what does the brain of a computer do",
+                "explain what the cpu does", "what is the cpu responsible for", "what does the central processing unit do"
+            ],
+            "responses": [
+                "The CPU runs every instruction your computer gets. When you open a game, click a link, or type a message, the CPU does the math and decision-making behind it, then tells the other parts what to do. It works through billions of tiny steps every second.",
+                "Think of the CPU as the manager of your PC. It reads instructions from programs, does the calculations, and coordinates the memory, storage, and graphics card so everything works together."
+            ]
+        },
+        {
+            "tag": "cpu_choosing",
+            "patterns": [
+                "which processor should i buy", "which cpu should i buy", "how do i pick a cpu",
+                "how do i choose a processor", "what cpu do i need for gaming", "best cpu for gaming",
+                "what processor is good for gaming", "what cpu is good for video editing",
+                "how many cores do i need", "how many cores are enough", "are more cores better",
+                "what do cores and threads mean", "what are threads", "what is clock speed",
+                "is ryzen better than intel", "intel or ryzen", "should i get an i5 or an i7",
+                "what cpu should i get for a budget build", "recommend a processor", "recommend a cpu"
+            ],
+            "responses": [
+                "For gaming, strong per-core speed matters most, and a mid-range chip (a Ryzen 5 or Core i5 class CPU) is plenty for most builds. Putting more of the budget into the GPU usually helps more. Video editing, streaming, and 3D rendering benefit from 8 or more cores.",
+                "Cores are separate workers inside the chip, threads let each core juggle more than one job, and clock speed (GHz) is how fast each core works. Compare benchmarks for the work you do rather than relying on any one number, and check that the socket matches your motherboard."
+            ]
+        },
+        {
+            "tag": "gpu",
+            "patterns": [
+                "gpu", "graphics card", "graphics processing unit", "video card", "what is a gpu",
+                "whats a gpu", "what is a graphics card", "whats a graphics card",
+                "tell me about gpus", "tell me about graphics cards", "explain graphics cards",
+                "what is a geforce card", "what is a radeon card", "what is an rtx card", "what is nvidia",
+                "how do nvidia gpu names work", "what do the gpu numbers mean", "what does rtx mean",
+                "is a 3090 better than a 4050", "is the 4070 better than the 3070", "what does the 70 in 4070 mean"
+            ],
+            "responses": [
+                "Ah, the mighty GPU! For NVIDIA names like the RTX 4070, the first digits are the generation (40 series) and the last two digits are the tier (70). A higher tier in the same generation is faster, and a newer generation is usually faster at the same tier. But a high tier from an older generation can beat a low tier from a newer one, so a 3090 can still beat a 4050.",
+                "A GPU (graphics card) is the part that draws everything you see on screen. NVIDIA makes GeForce RTX cards and AMD makes Radeon cards."
+            ]
+        },
+        {
+            "tag": "gpu_function",
+            "patterns": [
+                "what does a gpu do", "what does the gpu do", "what does a graphics card do",
+                "what does the graphics card do", "what is a gpu used for", "what is the gpu for",
+                "why do i need a gpu", "why do i need a graphics card", "how does a gpu work",
+                "how does a graphics card work", "what is the job of the gpu", "what is the purpose of a graphics card",
+                "does a gpu make games run better", "what does a video card do", "explain what the gpu does"
+            ],
+            "responses": [
+                "The GPU handles graphics. It draws every frame you see in games, video, and 3D programs, and it does thousands of small calculations at the same time, which is also why it is used for video editing, 3D rendering, and AI work.",
+                "The GPU takes instructions from the CPU and turns them into the picture on your screen. A stronger GPU means higher frame rates, higher resolutions, and better visual settings in games."
+            ]
+        },
+        {
+            "tag": "gpu_choosing",
+            "patterns": [
+                "which graphics card should i buy", "which gpu should i buy", "how do i pick a graphics card",
+                "how do i choose a gpu", "what gpu do i need for gaming", "best gpu for gaming",
+                "what graphics card is good for 1080p", "what graphics card is good for 1440p",
+                "what graphics card is good for 4k", "how much vram do i need", "what is vram",
+                "is nvidia better than amd", "nvidia or amd", "geforce or radeon",
+                "what gpu is good for a budget build", "recommend a graphics card", "recommend a gpu",
+                "what gpu do i need for video editing"
+            ],
+            "responses": [
+                "Match the GPU to your monitor: a 1080p screen needs far less power than a 4K one. Look at independent benchmarks for the games you play at your resolution, and check the amount of video memory (VRAM), since high resolutions and detailed textures need more.",
+                "Both NVIDIA and AMD make great cards, so compare price, benchmarks, and features for what you do rather than picking a brand. VRAM is the graphics card's own memory, and 8GB is a common minimum for modern gaming, with more helping at higher settings."
+            ]
+        },
+        {
+            "tag": "cpu_vs_gpu",
+            "patterns": [
+                "whats the difference between a cpu and a gpu", "what is the difference between cpu and gpu",
+                "cpu vs gpu", "gpu vs cpu", "cpu or gpu", "which is more important cpu or gpu",
+                "do i need a cpu and a gpu", "is a gpu the same as a cpu", "difference between processor and graphics card",
+                "should i spend more on cpu or gpu", "what matters more for gaming cpu or gpu"
+            ],
+            "responses": [
+                "The CPU is the manager that runs programs and coordinates everything, while the GPU is a specialist that draws the graphics. For gaming, the GPU usually matters more, so most of the budget goes there, with a solid mid-range CPU to keep up.",
+                "They are different jobs. The CPU handles general tasks in a few very capable cores, and the GPU handles huge numbers of small graphics calculations at once. You need both, and they should be balanced so neither holds the other back."
             ]
         },
         {
             "tag": "amd",
             "patterns": [
-                "amd",
-                "tell me about amd",
-                "is amd good",
-                "should i buy amd",
-                "amd or intel",
-                "amd or nvidia"
+                "amd", "tell me about amd", "what is amd", "is amd good", "should i buy amd",
+                "amd or intel", "amd or nvidia", "is amd better", "what does amd make",
+                "amd products", "i want amd parts"
             ],
             "responses": [
                 "AMD makes both processors and graphics cards! Do you mean Ryzen CPUs or Radeon GPUs? Tell me which one and I can go into more detail.",
@@ -142,47 +175,38 @@
         {
             "tag": "ram",
             "patterns": [
-                "ram",
-                "memory",
-                "how much ram do i need",
-                "what is ram",
-                "ddr4 or ddr5",
-                "is 16gb enough",
-                "should i get 32gb of ram",
-                "what ram speed should i buy"
+                "ram", "memory", "what is ram", "whats ram", "what does ram do", "what is memory in a pc",
+                "how much ram do i need", "how much memory do i need", "is 16gb of ram enough",
+                "is 8gb of ram enough", "should i get 32gb of ram", "what is ddr4", "what is ddr5",
+                "ddr4 or ddr5", "what ram speed should i buy", "does ram speed matter",
+                "what is dual channel", "how many ram sticks should i get", "which ram should i buy"
             ],
             "responses": [
                 "RAM is your computer's short-term working memory. 16GB is a solid baseline for gaming and everyday use, while 32GB helps with heavy multitasking, video editing, and large projects.",
-                "Make sure your RAM type matches your motherboard, since DDR4 and DDR5 are not interchangeable. Also, running two matching sticks together (dual channel) performs better than a single stick."
+                "Make sure your RAM type matches your motherboard, since DDR4 and DDR5 are not interchangeable. Running two matching sticks together (dual channel) performs better than a single stick."
             ]
         },
         {
             "tag": "storage",
             "patterns": [
-                "storage",
-                "ssd",
-                "hard drive",
-                "hdd",
-                "nvme",
-                "how much storage do i need",
-                "ssd or hdd",
-                "what is an nvme drive"
+                "storage", "ssd", "hard drive", "hdd", "nvme", "what is an ssd", "what is a hard drive",
+                "what is nvme", "what is an nvme drive", "how much storage do i need", "is 500gb enough",
+                "is 1tb enough", "ssd or hdd", "ssd vs hdd", "nvme or sata", "is nvme faster than ssd",
+                "what is the difference between ssd and nvme", "which drive should i buy", "what is m2"
             ],
             "responses": [
                 "SSDs are much faster than hard drives and make boot times and game loading noticeably quicker. NVMe SSDs plug into the motherboard and are faster than SATA SSDs, though the difference in everyday use is smaller than the jump from an HDD to any SSD.",
-                "A common setup is an SSD of 1TB or more for your operating system and games, plus an optional large HDD for bulk storage like media and backups. Modern games are big, so don't go too small."
+                "A common setup is an SSD of 1TB or more for your operating system and games, plus an optional large HDD for bulk storage like media and backups. Modern games are big, so do not go too small."
             ]
         },
         {
             "tag": "motherboard",
             "patterns": [
-                "motherboard",
-                "what is a motherboard",
-                "how do i pick a motherboard",
-                "what is a socket",
-                "what is a chipset",
-                "will this cpu fit my motherboard",
-                "atx or micro atx"
+                "motherboard", "what is a motherboard", "whats a motherboard", "what does a motherboard do",
+                "how do i pick a motherboard", "which motherboard should i buy", "what is a socket",
+                "what is a chipset", "will this cpu fit my motherboard", "is my cpu compatible with my motherboard",
+                "atx or micro atx", "what is mini itx", "what size motherboard do i need", "what is a cpu socket",
+                "how do i know if parts are compatible"
             ],
             "responses": [
                 "The motherboard connects every part of your PC, so compatibility is key. The CPU socket must match your processor, and the board's memory type (DDR4 or DDR5) must match your RAM.",
@@ -192,62 +216,51 @@
         {
             "tag": "psu",
             "patterns": [
-                "psu",
-                "power supply",
-                "how much wattage do i need",
-                "what is a power supply",
-                "which power supply should i buy",
-                "what does 80 plus mean"
+                "psu", "power supply", "what is a psu", "what is a power supply", "what does a power supply do",
+                "how much wattage do i need", "how many watts do i need", "what wattage power supply should i get",
+                "which power supply should i buy", "what does 80 plus mean", "what is 80 plus gold",
+                "is a cheap power supply okay", "do i need a good power supply", "how do i pick a psu"
             ],
             "responses": [
-                "The power supply feeds every part of your PC, so it's not a place to cut corners. Choose a reputable brand and pick a wattage with headroom above what your CPU and GPU need together. The GPU manufacturer's recommended PSU wattage is a good starting point.",
+                "The power supply feeds every part of your PC, so it is not a place to cut corners. Choose a reputable brand and pick a wattage with headroom above what your CPU and GPU need together. The GPU manufacturer's recommended PSU wattage is a good starting point.",
                 "The 80 Plus rating (Bronze, Gold, Platinum, and so on) tells you how efficient a power supply is. Gold is a popular sweet spot for most builds."
             ]
         },
         {
             "tag": "cooling",
             "patterns": [
-                "cooling",
-                "cpu cooler",
-                "air cooler or liquid cooler",
-                "what is an aio",
-                "my pc is overheating",
-                "how do i keep my pc cool",
-                "do i need a cooler",
-                "case fans"
+                "cooling", "cpu cooler", "what is a cpu cooler", "do i need a cpu cooler", "do i need a cooler",
+                "air cooler or liquid cooler", "air vs liquid cooling", "what is an aio", "what is liquid cooling",
+                "my pc is overheating", "my pc is too hot", "how do i keep my pc cool", "how many case fans do i need",
+                "case fans", "what is thermal paste", "why is my cpu so hot"
             ],
             "responses": [
-                "Good cooling keeps your CPU and GPU running at full speed. Many CPUs come with a stock cooler that works fine for light use, but a good air cooler is a quiet, reliable upgrade, and a liquid cooler (AIO) can handle hotter chips and look sleek.",
+                "Good cooling keeps your CPU and GPU running at full speed. Many CPUs come with a stock cooler that works for light use, but a good air cooler is a quiet, reliable upgrade, and a liquid cooler (AIO) can handle hotter chips.",
                 "Airflow matters as much as the cooler itself. Make sure your case has intake fans in front, exhaust fans in the back and top, and enough space around the parts for air to move."
             ]
         },
         {
             "tag": "build",
             "patterns": [
-                "build",
-                "build a pc",
-                "custom pc",
-                "gaming pc",
-                "workstation",
-                "i want to build a computer",
-                "help me plan a pc build",
-                "how do i build a gaming pc",
-                "budget pc build",
-                "which parts do i need for a pc"
+                "build", "build a pc", "build a computer", "custom pc", "gaming pc", "workstation",
+                "i want to build a computer", "i want to build a pc", "help me plan a pc build",
+                "help me build a pc", "how do i build a gaming pc", "budget pc build", "pc build for 1000 dollars",
+                "which parts do i need for a pc", "what parts do i need to build a pc", "what do i need to build a pc",
+                "recommend a pc build", "is building a pc hard", "should i build or buy a pc"
             ],
             "responses": [
                 "I can help you plan a PC build! What will you mainly use it for: gaming, video editing or other creative work, or general use? And do you have a rough budget?",
-                "Building a PC can be exciting! The main parts you'll need are a CPU, motherboard, RAM, storage, GPU, power supply, case, and cooling. Tell me your goals and budget and I can walk you through priorities.",
-                "For a gaming build, most of the budget typically goes to the GPU, followed by the CPU. For creative work, more cores and RAM matter more. Tell me what you'll use it for and I'll point you in the right direction."
+                "Building a PC can be exciting! The main parts you will need are a CPU, motherboard, RAM, storage, GPU, power supply, case, and cooling. Tell me your goals and budget and I can walk you through priorities.",
+                "For a gaming build, most of the budget typically goes to the GPU, followed by the CPU. For creative work, more cores and RAM matter more."
             ]
         },
         {
             "tag": "noanswer",
             "patterns": [],
             "responses": [
-                "Sorry, I can't understand you. Can you rephrase?",
-                "I'm not sure I understand. Could you clarify? You can type \"help\" to see what I can answer.",
-                "I didn't catch that. Can you say it differently?"
+                "Sorry, I cannot understand you. Can you rephrase?",
+                "I am not sure I understand. Could you clarify? You can type \"help\" to see what I can answer.",
+                "I did not catch that. Can you say it differently?"
             ]
         }
     ]
