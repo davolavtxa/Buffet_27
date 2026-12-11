@@ -103,6 +103,21 @@
             ]
         },
         {
+            "tag": "best_cpu",
+            "patterns": [
+                "what is the best cpu", "whats the best cpu", "best cpu", "the best cpu",
+                "what is the best processor", "whats the best processor", "best processor",
+                "which cpu is the best", "which processor is the best", "what is the best cpu right now",
+                "what is the best cpu on the market", "what is the best cpu in the world",
+                "what is the fastest cpu", "what is the fastest processor", "what is the most powerful cpu",
+                "what is the strongest processor", "top cpu", "top processor", "number one cpu"
+            ],
+            "responses": [
+                "The best CPU depends on what you do. Flagship chips (Ryzen 9 or Core i9 / Core Ultra 9 class) are the fastest overall, but they cost a lot. For gaming, a mid-range chip gets you nearly the same frame rates for much less, and for video editing or 3D rendering, more cores are worth paying for. The top spot changes with every new release, so check recent benchmark reviews.",
+                "There is no single best CPU for everyone. The fastest chips are the high-end Ryzen 9 and Core i9 / Core Ultra 9 models, but the best value is usually a mid-range Ryzen 5 or Core i5 class chip. Tell me what you will use it for (gaming, editing, or general use) and your budget, and I can narrow it down."
+            ]
+        },
+        {
             "tag": "gpu",
             "patterns": [
                 "gpu", "graphics card", "graphics processing unit", "video card", "what is a gpu",
