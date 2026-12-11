@@ -8,7 +8,7 @@ import requests
 
 model = joblib.load("./intents.pkl")
 
-with open("./intents.jon")as file:
+with open("./intents.json")as file:
     data =json.load(file)["intents"]
 
 def get_response(tag):
